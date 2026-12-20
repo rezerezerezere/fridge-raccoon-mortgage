@@ -12,6 +12,7 @@ def load_grumble() -> str:
     assert len(grumble) <= MAX_CHARS, f"grumble over {MAX_CHARS} chars"
     assert "shredded cheese" in grumble, "the cheese gets eaten by hand"
     assert "raccoon with a mortgage" in grumble, "the raccoon owns property"
+    assert grumble.startswith("Oh, wonderful, 2 AM"), "the fridge opens sarcastic"
     return grumble
 
 
